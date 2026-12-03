@@ -1,13 +1,6 @@
-
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-
-
-
-
-
-
 
 /* =================================
    RENEWABLE MIRROR NAVBAR
@@ -158,66 +151,6 @@
   cursor: pointer;
 }
 
-/* MOBILE DRAWER */
-
-.rm-mobile-overlay {
-  position: fixed;
-  inset: 0;
-  z-index: 100;
-  background: rgba(0, 0, 0, 0.55);
-}
-
-.rm-mobile-drawer {
-  position: absolute;
-  top: 0;
-  right: 0;
-  width: min(380px, 88%);
-  height: 100%;
-  padding: 28px;
-  background: #f8f7ef;
-  display: flex;
-  flex-direction: column;
-}
-
-.rm-drawer-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 35px;
-}
-
-.rm-drawer-header img {
-  width: 145px;
-}
-
-.rm-drawer-header button {
-  border: none;
-  background: transparent;
-  cursor: pointer;
-  color: #172219;
-}
-
-.rm-mobile-drawer > a:not(.rm-mobile-contact) {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 18px 0;
-  border-bottom: 1px solid #dedfd5;
-  font-size: 18px;
-  color: #172219;
-}
-
-.rm-mobile-contact {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 15px 18px;
-  margin-top: 25px;
-  border-radius: 40px;
-  background: #172219;
-  color: white;
-}
-
 /* TABLET */
 
 @media (max-width: 950px) {
@@ -255,30 +188,8 @@
   }
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* 
 hero section css */
-
-
 
 /* =====================================
    RENEWABLE MIRROR - HERO SECTION
@@ -505,10 +416,6 @@ hero section css */
   }
 }
 
-
-
-
-
 /* ===== GLOBAL TYPOGRAPHY FIX ===== */
 
 body {
@@ -602,14 +509,6 @@ button {
     font-size: 10px;
   }
 }
-
-
-
-
-
-
-
-
 
 /* =========================================
    RENEWABLE MIRROR - FIXED NAVBAR
@@ -817,7 +716,7 @@ button {
   transform: rotate(45deg);
 }
 
-/* MOBILE MENU */
+/* MOBILE MENU BUTTON */
 
 .rm-mobile-toggle {
   display: none;
@@ -830,77 +729,6 @@ button {
   background: #10271b;
   color: white;
   cursor: pointer;
-}
-
-.rm-mobile-overlay {
-  position: fixed;
-  inset: 0;
-  z-index: 10000;
-  background: rgba(0, 0, 0, 0.65);
-}
-
-.rm-mobile-drawer {
-  position: absolute;
-  top: 0;
-  right: 0;
-  width: min(88%, 390px);
-  height: 100%;
-  padding: 25px;
-  overflow-y: auto;
-  background: #10271b;
-  color: white;
-}
-
-.rm-drawer-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding-bottom: 30px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-}
-
-.rm-drawer-header img {
-  width: 125px;
-  height: auto;
-}
-
-.rm-drawer-header button {
-  display: flex;
-  width: 40px;
-  height: 40px;
-  align-items: center;
-  justify-content: center;
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  border-radius: 50%;
-  background: transparent;
-  color: white;
-}
-
-.rm-mobile-drawer > a {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 19px 5px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-  color: white;
-  font-size: 14px;
-  font-weight: 600;
-  text-decoration: none;
-}
-
-.rm-mobile-drawer > a:hover {
-  color: #d8bd76;
-}
-
-.rm-mobile-drawer > .rm-mobile-contact {
-  justify-content: center;
-  gap: 12px;
-  margin-top: 30px;
-  padding: 16px;
-  border: 0;
-  border-radius: 50px;
-  background: #d8bd76;
-  color: #17291f;
 }
 
 /* RESPONSIVE */
@@ -942,11 +770,6 @@ button {
     min-height: 52px;
   }
 }
-
-
-
-
-
 
 /* FINAL NAVBAR POSITION FIX */
 
@@ -992,31 +815,6 @@ button {
     width: 100% !important;
   }
 }
-
-
-
-/* feacture css */
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 /* ==========================================
    FINAL SCROLLED NAVBAR - WHITE THEME
@@ -1077,4 +875,136 @@ button {
   background: transparent !important;
   color: #17212b !important;
   border-color: #dce3e8;
+}
+
+/* =========================================
+   MOBILE DRAWER (FINAL - DARK GREEN)
+========================================= */
+
+.rm-mobile-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  background: rgba(0, 0, 0, 0.65);
+}
+
+.rm-mobile-drawer {
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: 10001;
+  width: min(88%, 390px);
+  height: 100%;
+  padding: 25px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  background: #10271b;
+  color: #ffffff;
+}
+
+/* HEADER */
+
+.rm-drawer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 30px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.rm-drawer-header img {
+  width: 125px;
+  height: auto;
+}
+
+.rm-drawer-header button {
+  display: flex;
+  width: 40px;
+  height: 40px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 50%;
+  background: transparent;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+/* NORMAL LINKS (Home, Magazine, About, Gallery) */
+
+.rm-mobile-drawer > a:not(.rm-mobile-contact) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 19px 5px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.rm-mobile-drawer > a:not(.rm-mobile-contact):hover {
+  color: #d8bd76;
+}
+
+/* GROUPS (News, More) */
+
+.rm-mobile-group {
+  padding: 6px 5px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.rm-mobile-group a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.rm-mobile-group a:hover {
+  color: #d8bd76;
+}
+
+.rm-mobile-group button {
+  border: 0;
+  background: transparent;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 12px 0;
+  cursor: pointer;
+}
+
+/* ICONS */
+
+.rm-mobile-drawer svg {
+  color: #ffffff;
+}
+
+/* CONTACT BUTTON */
+
+.rm-mobile-drawer > .rm-mobile-contact {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 30px;
+  padding: 16px;
+  border: 0;
+  border-radius: 50px;
+  background: #d8bd76;
+  color: #17291f;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.rm-mobile-drawer > .rm-mobile-contact svg {
+  color: #17291f;
 }

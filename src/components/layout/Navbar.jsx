@@ -177,6 +177,8 @@
 import { useEffect, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
+import { createPortal } from "react-dom";
+
 import {
   ArrowUpRight,
   ChevronDown,
@@ -446,7 +448,8 @@ export default function Navbar() {
         </button>
       </div>
 
-      {/* MOBILE DRAWER */}
+       {/* MOBILE DRAWER */}
+      {createPortal(
       <AnimatePresence>
         {mobileOpen && (
           <motion.div
@@ -618,19 +621,19 @@ export default function Navbar() {
 {/* CONTACT */}
 <Link
   to="/contact"
-  className="!inline-flex !items-center !justify-center !gap-2.5 !rounded-full !bg-[#f39200] !px-6 !py-3 !text-[12px] !font-bold !text-white !shadow-none !transition-all !duration-300 hover:!bg-[#df8200] hover:!-translate-y-0.5"
+  className="rm-mobile-contact"
+  onClick={closeMobileMenu}
 >
   Contact Us
-
-  <span className="!flex !h-auto !w-auto !items-center !justify-center !rounded-none !bg-transparent !p-0 !text-white">
-    <ArrowUpRight size={16} />
-  </span>
+  <ArrowUpRight size={16} />
 </Link>
 
             </motion.div>
           </motion.div>
         )}
-      </AnimatePresence>
+      </AnimatePresence>,
+      document.body
+      )}
     </header>
   );
 }
